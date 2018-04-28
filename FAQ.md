@@ -1,4 +1,5 @@
 # FAQ
+
 Q1: Unable to connect http://localhost:8888
 
 A1: The web server is provided by dreamview, so first check:
@@ -10,4 +11,8 @@ gdb --args /apollo/bazel-bin/modules/dreamview/dreamview --flagfile=/apollo/modu
 `
 and find the backtrace.
 * If it's running, then check the logs under data/log/dreamview.[INFO, WARNING,ERROR], and make you are not access that address behind a firewall/proxy.
+
+
+## [Other issues](https://github.com/ApolloAuto/apollo/issues)
+
 
