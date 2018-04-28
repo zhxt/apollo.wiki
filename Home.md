@@ -16,7 +16,7 @@ We highly recommended you to follow the official build guide in the [README](htt
 
 ## Troubleshooting
 
-[Frequently Asked Questions]()
+[Frequently Asked Questions](https://github.com/zhxt/apollo/wiki/FAQ)
 
 ## Join the Discussion
 Please join and stay tuned at #apolloauto channel on [Freenode IRC](https://github.com/ApolloAuto/apollo/blob/master/docs/howto/how_to_use_IRC_client_on_ubuntu.md).
