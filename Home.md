@@ -6,6 +6,7 @@ This is a unofficial wiki for [ApolloAuto](https://github.com/ApolloAuto/apollo/
 
 |Release version|Release date |
 |---------------|--------------|
+| Apollo 3.0 | 5th July, 2018 (Original Plan)|
 |[Apollo 2.5](https://github.com/ApolloAuto/apollo/blob/master/docs/quickstart/apollo_2_5_quick_start.md)     | 19th April, 2018|
 |[Apollo 2.0](https://github.com/ApolloAuto/apollo/blob/master/docs/quickstart/apollo_2_0_quick_start.md)     | 8th January, 2018|
 |[Apollo 1.5]()     | 20th September, 2017|
