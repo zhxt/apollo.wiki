@@ -2,7 +2,7 @@
 
 Q1: Unable to connect http://localhost:8888
 
-A1: The web server is provided by dreamview, so please check if dreamview works correctly:
+A1: The web server is provided by dreamview, so please check if dreamview process is running correctly:
 
 * After execute `bash scripts/bootstrap.sh` wait for one minutes, then check if dreamview process still running with ps/pgrep. 
 * If it's not running, manually start dreamview with gdb:
