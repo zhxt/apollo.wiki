@@ -33,7 +33,7 @@ Program terminated with signal SIGILL, Illegal instruction.
 #9  0x0000000000000000 in ?? ()
 (gdb) q
 ```
-Probably you need to rebuild pcl lib by your self and replace the one in the docker.
+Probably you need to rebuild pcl lib by yourself and replace the one in the docker.
 
 * If it's running, then check the logs under data/log/dreamview.[INFO, WARNING,ERROR], and check if the port 8888 is used by dreamview with `lsof -i :8888`, also you need to make you are not access that address behind a firewall/proxy.
 
