@@ -12,5 +12,5 @@
 * [开发者说 | Apollo AdaperManager和Routing 模块源代码分析](https://mp.weixin.qq.com/s?__biz=MzI1NjkxOTMyNQ==&mid=2247484139&idx=1&sn=ed10d670bd36a89488c00d1c8665deb6&chksm=ea1e1099dd69998f81f3bf4b73ecb0e8ac468bfed0f6e9572fa4c782c73047dc4c8e64a58043&mpshare=1&scene=1&srcid=0429oM7hrx7QMGzhfP6fwNZ4&pass_ticket=fSPXHmdb4nD4BmFguIuiOgXW%2BPx%2BlVTNUPDTe0DG3CIT5yjnaPXLhKAS2LLGVQ1J#rd)
 * [开发者说 | 仅需5000元，即可配置Apollo计算平台！](https://mp.weixin.qq.com/s?__biz=MzI1NjkxOTMyNQ==&mid=2247483941&idx=1&sn=bac343b7c0e24c09903f2ccac8527c5b&chksm=ea1e1057dd69994135587570e07634fc96309b8418c5050c221d69941d0493ed9d438e338d65&mpshare=1&scene=1&srcid=0429jTo6VUjjzrYOuWX25gpw&pass_ticket=fSPXHmdb4nD4BmFguIuiOgXW%2BPx%2BlVTNUPDTe0DG3CIT5yjnaPXLhKAS2LLGVQ1J#rd)
 
-### Official Classes
+### Official Talks
 * [自动驾驶公开课 | Apollo 2.0多传感器融合定位模块](https://mp.weixin.qq.com/s?__biz=MzI1NjkxOTMyNQ==&mid=2247484445&idx=1&sn=9f5788fa3cbf8a9807151bcc3cc03e00&chksm=ea1e166fdd699f795596f7b00996d352d027889b81d5b32ae890b907737b31bc1f7b210e17cb&mpshare=1&scene=1&srcid=0428MhnxkOFKWAgueG8HhmBc&pass_ticket=A1ZSRTf2vUu1hlsaMnusbTAbYUjllkW8pa74bz1AmNwBV06oUythTp9hVIVfFWLH#rd)
