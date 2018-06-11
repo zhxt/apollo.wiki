@@ -37,7 +37,7 @@ Probably you need to rebuild pcl lib by yourself and replace the one in the dock
 
 * If it's running, then check the logs under data/log/dreamview.[INFO, WARNING,ERROR], and check if the port 8888 is used by dreamview with `lsof -i :8888`, also you need to make you are not access that address behind a firewall/proxy.
 
-### Q2: rosplay command not found
+### Q2: rosbag command not found
 
 A2: 
 If you got this error when you're inside docker env, you're probably using the user 'root' for running Apollo.
