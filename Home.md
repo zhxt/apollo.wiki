@@ -20,4 +20,10 @@ We highly recommended you to follow the official build guide in the [README](htt
 [Frequently Asked Questions](https://github.com/zhxt/apollo/wiki/FAQ)
 
 ## Join the Discussion
-Please join and stay tuned at #apolloauto channel on [Freenode IRC](https://github.com/ApolloAuto/apollo/blob/master/docs/howto/how_to_use_IRC_client_on_ubuntu.md).
+- IRC
+
+Say hello to **#apolloauto** channel on [Freenode IRC](https://github.com/ApolloAuto/apollo/blob/master/docs/howto/how_to_use_IRC_client_on_ubuntu.md).
+
+- Wechat Group
+
+Add 'apollodev' as friend in Wechat, leave a message for joining in Apollo Developers Group.
