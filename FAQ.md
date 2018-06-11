@@ -1,6 +1,6 @@
 # FAQ
 
-Q1: Unable to connect http://localhost:8888
+### Q1: Unable to connect http://localhost:8888
 
 A1: The web server is provided by dreamview, so please check if dreamview process is running correctly:
 
@@ -36,6 +36,16 @@ Program terminated with signal SIGILL, Illegal instruction.
 Probably you need to rebuild pcl lib by yourself and replace the one in the docker.
 
 * If it's running, then check the logs under data/log/dreamview.[INFO, WARNING,ERROR], and check if the port 8888 is used by dreamview with `lsof -i :8888`, also you need to make you are not access that address behind a firewall/proxy.
+
+### Q2: rosplay command not found
+
+A2: 
+If you got this error when you're inside docker env, you're probably using the user 'root' for running Apollo.
+
+For use root , you may need to do some additional work:
+source /apollo/scripts/apollo_base.sh (this script include the ros environment setup procedure source /home/tmp/ros/setup.bash(for dev docker), or you can only source the ros env setup script as well).
+
+Usually, this could be avoid by running Apollo as a normal user, since it will be configured into .bashrc automatically.
 
 ## [Other issues](https://github.com/ApolloAuto/apollo/issues)
 
