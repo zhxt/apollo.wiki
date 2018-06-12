@@ -26,4 +26,4 @@ Say hello to **#apolloauto** channel on [Freenode IRC](https://github.com/Apollo
 
 - Wechat Group
 
-Add 'apollodev' as friend in Wechat, leave a message for joining in Apollo Developers Group.
+Add 'apollodev' as friend in [Wechat](http://www.wechat.com), leave a message for joining in Apollo Developers Group.
