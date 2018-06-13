@@ -47,6 +47,17 @@ source /apollo/scripts/apollo_base.sh (this script include the ros environment s
 
 Usually, this could be avoid by running Apollo as a normal user, since it will be configured into .bashrc automatically.
 
+### Q3: Got permission denied while trying to connect to the Docker daemon socket at unix:///var/run/docker.sock: Get http://%2Fvar%2Frun%2Fdocker.sock/v1.37/containers/json: dial unix /var/run/docker.sock: connect: permission denied
+
+A3: 
+
+```
+sudo usermod -a -G docker $USER
+newgrp docker
+docker ps
+```
+
+
 ## [Other issues](https://github.com/ApolloAuto/apollo/issues)
 
 
