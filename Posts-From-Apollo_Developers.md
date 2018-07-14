@@ -14,3 +14,4 @@
 
 ### Official Talks
 * [自动驾驶公开课 | Apollo 2.0多传感器融合定位模块](https://mp.weixin.qq.com/s?__biz=MzI1NjkxOTMyNQ==&mid=2247484445&idx=1&sn=9f5788fa3cbf8a9807151bcc3cc03e00&chksm=ea1e166fdd699f795596f7b00996d352d027889b81d5b32ae890b907737b31bc1f7b210e17cb&mpshare=1&scene=1&srcid=0428MhnxkOFKWAgueG8HhmBc&pass_ticket=A1ZSRTf2vUu1hlsaMnusbTAbYUjllkW8pa74bz1AmNwBV06oUythTp9hVIVfFWLH#rd)
+* [自动驾驶公开课 | Apollo 2.5预测系统介绍](https://mp.weixin.qq.com/s/48DcWP1kAoze0Lv8jHY3Ow)
