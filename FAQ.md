@@ -57,6 +57,11 @@ newgrp docker
 docker ps
 ```
 
+### Q4: ERROR: gcc: internal compiler error: Killed (program cc1plus)
+
+A4: bash apollo.sh build -j N
+
+Reduce the number of N if you got a error `gcc: internal compiler error: Killed `
 
 ## [Other issues](https://github.com/ApolloAuto/apollo/issues)
 
