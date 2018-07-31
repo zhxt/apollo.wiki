@@ -13,6 +13,13 @@
 * [开发者说 | 仅需5000元，即可配置Apollo计算平台！](https://mp.weixin.qq.com/s?__biz=MzI1NjkxOTMyNQ==&mid=2247483941&idx=1&sn=bac343b7c0e24c09903f2ccac8527c5b&chksm=ea1e1057dd69994135587570e07634fc96309b8418c5050c221d69941d0493ed9d438e338d65&mpshare=1&scene=1&srcid=0429jTo6VUjjzrYOuWX25gpw&pass_ticket=fSPXHmdb4nD4BmFguIuiOgXW%2BPx%2BlVTNUPDTe0DG3CIT5yjnaPXLhKAS2LLGVQ1J#rd)
 
 ### Official Talks
+
 * [自动驾驶公开课 | Apollo 2.5自动驾驶规划控制](https://mp.weixin.qq.com/s/7ftd941pycD7h_R10cDecg)
 * [自动驾驶公开课 | Apollo 2.5预测系统介绍](https://mp.weixin.qq.com/s/48DcWP1kAoze0Lv8jHY3Ow)
 * [自动驾驶公开课 | Apollo 2.0多传感器融合定位模块](https://mp.weixin.qq.com/s?__biz=MzI1NjkxOTMyNQ==&mid=2247484445&idx=1&sn=9f5788fa3cbf8a9807151bcc3cc03e00&chksm=ea1e166fdd699f795596f7b00996d352d027889b81d5b32ae890b907737b31bc1f7b210e17cb&mpshare=1&scene=1&srcid=0428MhnxkOFKWAgueG8HhmBc&pass_ticket=A1ZSRTf2vUu1hlsaMnusbTAbYUjllkW8pa74bz1AmNwBV06oUythTp9hVIVfFWLH#rd)
+
+### Community Wechat Group Shares
+
+* [社群分享内容 | Apollo相对地图：基于人工驾驶路径的实时地图生成](https://mp.weixin.qq.com/s/Gt1yhezv6qum-fYmjv3tFQ)
+* [社群分享内容 | 自动驾驶汽车硬件系统概述](https://mp.weixin.qq.com/s/WWm1tkCXVJgdlVbsXCTYIg)
+
