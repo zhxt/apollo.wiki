@@ -13,7 +13,7 @@
 * [开发者说 | 仅需5000元，即可配置Apollo计算平台！](https://mp.weixin.qq.com/s?__biz=MzI1NjkxOTMyNQ==&mid=2247483941&idx=1&sn=bac343b7c0e24c09903f2ccac8527c5b&chksm=ea1e1057dd69994135587570e07634fc96309b8418c5050c221d69941d0493ed9d438e338d65&mpshare=1&scene=1&srcid=0429jTo6VUjjzrYOuWX25gpw&pass_ticket=fSPXHmdb4nD4BmFguIuiOgXW%2BPx%2BlVTNUPDTe0DG3CIT5yjnaPXLhKAS2LLGVQ1J#rd)
 
 ### Official Talks
-
+* [技术沙龙 (北京站0728) | Apollo 3.0自动驾驶开放平台介绍](https://mp.weixin.qq.com/s/nmFFCu9MToQWEuhFB4z3zA)
 * [自动驾驶公开课 (北京站0728) | Apollo 3.0自动驾驶技术全解读：从研发到量产](https://mp.weixin.qq.com/s/iV8r3oxHKB3t-RStrexxDg)
 * [自动驾驶公开课 | Apollo 2.5自动驾驶规划控制](https://mp.weixin.qq.com/s/7ftd941pycD7h_R10cDecg)
 * [自动驾驶公开课 | Apollo 2.5预测系统介绍](https://mp.weixin.qq.com/s/48DcWP1kAoze0Lv8jHY3Ow)
