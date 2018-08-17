@@ -26,3 +26,7 @@
 * [社群分享内容 | Apollo相对地图：基于人工驾驶路径的实时地图生成](https://mp.weixin.qq.com/s/Gt1yhezv6qum-fYmjv3tFQ)
 * [社群分享内容 | 自动驾驶汽车硬件系统概述](https://mp.weixin.qq.com/s/WWm1tkCXVJgdlVbsXCTYIg)
 
+
+### Free Course, Self-Driving fundamentals
+
+* [Apollo自动驾驶入门课程第③讲 — 定位 ](https://mp.weixin.qq.com/s/KJbm4wfsTLxT5LGR7GV_SA)
