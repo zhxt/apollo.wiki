@@ -14,9 +14,11 @@
 
 ### Official Talks
 
+* [技术沙龙 (北京站0728) | 关于Apollo 3.0功能安全 ](https://mp.weixin.qq.com/s/M3mJ8BWSA1NsngmebEx_Gw)
+* [技术沙龙 (北京站0728) | Apollo3.0 PnC更新以及车辆开放平台介绍](https://mp.weixin.qq.com/s/sl45zTwdZizX0Odg5AyZOg)
 * [技术沙龙 (北京站0728) | 自动驾驶硬件系统及Apollo硬件开发平台介绍](https://mp.weixin.qq.com/s/DukRh18wprT70C5nMxDtkA)
 * [技术沙龙 (北京站0728) | Apollo 3.0自动驾驶开放平台介绍](https://mp.weixin.qq.com/s/nmFFCu9MToQWEuhFB4z3zA)
-* [自动驾驶公开课 (北京站0728) | Apollo 3.0自动驾驶技术全解读：从研发到量产](https://mp.weixin.qq.com/s/iV8r3oxHKB3t-RStrexxDg)
+* [技术沙龙 (北京站0728) | Apollo 3.0自动驾驶技术全解读：从研发到量产](https://mp.weixin.qq.com/s/iV8r3oxHKB3t-RStrexxDg)
 * [自动驾驶公开课 | Apollo 2.5自动驾驶规划控制](https://mp.weixin.qq.com/s/7ftd941pycD7h_R10cDecg)
 * [自动驾驶公开课 | Apollo 2.5预测系统介绍](https://mp.weixin.qq.com/s/48DcWP1kAoze0Lv8jHY3Ow)
 * [自动驾驶公开课 | Apollo 2.0多传感器融合定位模块](https://mp.weixin.qq.com/s/PFCCRBGWmaTQkeyOlG1qng)
