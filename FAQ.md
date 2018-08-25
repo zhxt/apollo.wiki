@@ -61,7 +61,8 @@ docker ps
 
 A4: bash apollo.sh build -j N
 
-Reduce the number of N if you got a error `gcc: internal compiler error: Killed `
+Reduce the number of N if you got a error `gcc: internal compiler error: Killed `.
+This is because the system memory is running out(OOM) lowmemorykiller is triggered. 
 
 ## [Other issues](https://github.com/ApolloAuto/apollo/issues)
 
