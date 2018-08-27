@@ -14,6 +14,7 @@
 
 ### Official Talks
 
+* [技术沙龙 (北京站0728) | Apollo 3.0量产园区自动驾驶解决方案](https://mp.weixin.qq.com/s/2PZ7inkmfI2AOg4Oux5Tow)
 * [技术沙龙 (北京站0728) | 关于Apollo 3.0功能安全 ](https://mp.weixin.qq.com/s/M3mJ8BWSA1NsngmebEx_Gw)
 * [技术沙龙 (北京站0728) | Apollo3.0 PnC更新以及车辆开放平台介绍](https://mp.weixin.qq.com/s/sl45zTwdZizX0Odg5AyZOg)
 * [技术沙龙 (北京站0728) | 自动驾驶硬件系统及Apollo硬件开发平台介绍](https://mp.weixin.qq.com/s/DukRh18wprT70C5nMxDtkA)
