@@ -23,6 +23,8 @@
 * [自动驾驶公开课 | Apollo 2.5自动驾驶规划控制](https://mp.weixin.qq.com/s/7ftd941pycD7h_R10cDecg)
 * [自动驾驶公开课 | Apollo 2.5预测系统介绍](https://mp.weixin.qq.com/s/48DcWP1kAoze0Lv8jHY3Ow)
 * [自动驾驶公开课 | Apollo 2.0多传感器融合定位模块](https://mp.weixin.qq.com/s/PFCCRBGWmaTQkeyOlG1qng)
+* [干货曝光（二）｜资深架构师首次解密Apollo ROS有何不同！](https://mp.weixin.qq.com/s/nYVuqYvUBdBJ84EdNaF1dQ)
+* [干货曝光（一）｜资深架构师首次解密“Apollo”！ ](https://mp.weixin.qq.com/s/n1sEQo9WAqrvU5xUA35wAQ)
 
 ### Community Wechat Group Shares
 
