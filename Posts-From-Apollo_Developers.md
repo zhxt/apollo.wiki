@@ -35,6 +35,7 @@
 
 ### Free Course, Self-Driving fundamentals
 
+* [ Apollo自动驾驶入门课程第⑦讲 — 规划（上）](https://mp.weixin.qq.com/s/ZBHKDtnaEI9sVCfEfeeUlQ)
 * [Apollo自动驾驶入门课程第⑥讲 — 预测](https://mp.weixin.qq.com/s/6ro9y69h-6yHZ7MfodxUHQ)
 * [Apollo自动驾驶入门课程第⑤讲 — 感知（下）](https://mp.weixin.qq.com/s/FqW2X9LJZvNe9efllAYhTQ)
 * [Apollo自动驾驶入门课程第④讲 — 感知（上）](https://mp.weixin.qq.com/s/BCNrsuoThJt031jCnbAjAA)
