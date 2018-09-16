@@ -1,6 +1,8 @@
 ## Posts From Apollo_Developers
 
 ### Developer Talks
+
+* [开发者说 | Apollo定位模块浅析](https://mp.weixin.qq.com/s/vJyA0oaGXCCWjUr8clqZRA)
 * [开发者说 | 全新Apollo2.5版导航模式来了！让Apollo上车调试更便捷！](https://mp.weixin.qq.com/s/x1zfSAKE1MMAymaj8VVumw)
 * [开发者说 | 使用Visual Studio Code编译、调试Apollo项目](https://mp.weixin.qq.com/s/iN3T8r23e6Sq_EfzJlcCtQ)
 * [开发者说 | 在Docker内使用GDB调试Apollo项目的核心转储（Core Dump）文件 ](https://mp.weixin.qq.com/s/c01dfvynj9wAwWBqg6zq8g)
