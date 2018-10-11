@@ -30,9 +30,10 @@
 
 ### Community Wechat Group Shares
 
-* [社群分享内容 | Lattice Planner规划算法 ](https://mp.weixin.qq.com/s/YDIoVf20kybu8JEUY3GZWg)
+* [社群分享内容 | Lattice Planner规划算法](https://mp.weixin.qq.com/s/YDIoVf20kybu8JEUY3GZWg)
 * [社群分享内容 | Apollo相对地图：基于人工驾驶路径的实时地图生成](https://mp.weixin.qq.com/s/Gt1yhezv6qum-fYmjv3tFQ)
 * [社群分享内容 | 自动驾驶汽车硬件系统概述](https://mp.weixin.qq.com/s/WWm1tkCXVJgdlVbsXCTYIg)
+* [社群分享内容 | 基于单目摄像头的物体检测](https://mp.weixin.qq.com/s/XdH54ImSfgadCoISmVyyVg)
 
 
 ### Free Course, Self-Driving fundamentals
