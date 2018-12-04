@@ -2,6 +2,10 @@
 
 ### Developer Talks
 
+* [开发者说 | Apollo感知解析之MinBox障碍物边框构建](https://mp.weixin.qq.com/s/fsZREKxrHFQlII0VF60DBQ)
+* [开发者说 | Apollo感知解析之基于卷积神经网络分割](https://mp.weixin.qq.com/s/Jk2lOVurR_dO8LMSUg3Yrw)
+* [开发者说 | 关于激光雷达感知模块的分析](https://mp.weixin.qq.com/s/oG1MQQp8jqpFr2ay-bhIcw)
+* [开发者说 | 关于高精地图ROI过滤器的解析](https://mp.weixin.qq.com/s/nFMUZr51lYEAS3Y3cECPGA)
 * [开发者说 | Apollo定位模块浅析](https://mp.weixin.qq.com/s/vJyA0oaGXCCWjUr8clqZRA)
 * [开发者说 | 全新Apollo2.5版导航模式来了！让Apollo上车调试更便捷！](https://mp.weixin.qq.com/s/x1zfSAKE1MMAymaj8VVumw)
 * [开发者说 | 使用Visual Studio Code编译、调试Apollo项目](https://mp.weixin.qq.com/s/iN3T8r23e6Sq_EfzJlcCtQ)
